@@ -79,6 +79,7 @@ curl -fsSL https://raw.githubusercontent.com/Egrom92/magpie/main/uninstall.sh | 
 
 - [2pic](https://eglibyte.ee/ru/2pic.html) — скриншоты и видео с экрана
 - [Oops](https://eglibyte.ee/ru/oops.html) — исправляет текст, набранный не в той раскладке
+- [Täpp](https://eglibyte.ee/ru/tapp.html) — эстонские буквы ü õ ö ä в английской раскладке
 - [Peekaboo](https://eglibyte.ee/ru/peekaboo.html) — прячет лишние значки в строке меню
 - [Lark](https://eglibyte.ee/ru/lark.html) — звук, микрофон и пауза для всего, что играет
 
